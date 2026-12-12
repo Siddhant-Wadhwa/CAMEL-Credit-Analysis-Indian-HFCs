@@ -56,11 +56,16 @@ CAMEL is a supervisory framework used by banking regulators, including the RBI, 
 - **LIC Housing Finance ranked last.** It was the most leveraged lender, averaging 10.2x debt-to-equity against roughly 4.2x to 4.7x for HDFC, Indiabulls and HUDCO. It also had the lowest ROA (1.08%) and net profit margin (12.8%), and its net NPAs rose from 1.08% to about 2.5%.
 - **PNB Housing Finance ranked fourth.** It had the weakest asset quality, with net NPAs peaking at 5.06% in FY2022, and paid no dividends from FY2020 to FY2023.
 
+## Credit memo: LIC Housing Finance
+
+LIC HFL scores lowest in the peer group, yet it holds a CRISIL AAA/Stable rating. The [one-page credit memo](LIC_HFL_Credit_Memo.pdf) explains why: its standalone metrics are the weakest of the five (10.2x leverage, 1.08% ROA, rising net NPAs), but support from its parent, LIC of India (45.24% stake), underpins its overall credit profile.
+
 ## Repository contents
 
 | File | What it is |
 |---|---|
 | `CAMEL_Analysis_Indian_HFCs.xlsx` | Ratio data for all 5 years, scoring logic and final ranking. All scores and totals are live Excel formulas, so changing any input updates the ranking. |
+| `LIC_HFL_Credit_Memo.pdf` | One-page credit memo on LIC Housing Finance: business profile, key ratios vs peers, strengths, weaknesses and outlook |
 | `README.md` | This summary |
 
 ## Limitations and data notes
